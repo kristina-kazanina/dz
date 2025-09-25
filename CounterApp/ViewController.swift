@@ -1,10 +1,3 @@
-//
-//  ViewController.swift
-//  CounterApp
-//
-//  Created by Кристина Казанина on 24.09.2025.
-//
-
 import UIKit
 
 class ViewController: UIViewController {
